@@ -9,7 +9,6 @@ OBS: All users are fake.
 ***
 ![Meu Perfil](https://raw.githubusercontent.com/pedropaulowski/socialrank/master/templates/profiles.png)
 ***
-![Meu Perfil](https://raw.githubusercontent.com/pedropaulowski/socialrank/master/templates/3a4e09be45efd325e35c1aab218b354c.gif)
 
 ### Why a people rating network?
 
