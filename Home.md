@@ -9,6 +9,8 @@ OBS: All users are fake.
 ***
 ![Meu Perfil](https://raw.githubusercontent.com/pedropaulowski/socialrank/master/templates/profiles.png)
 ***
+![Meu Perfil](https://raw.githubusercontent.com/pedropaulowski/socialrank/master/templates/3a4e09be45efd325e35c1aab218b354c.gif)
+
 ### Why a people rating network?
 
 What motivated me most was the fact that other social networks do not have an option to rate users (except those apps that users provide services are rated for the work done and not for their personality, friendliness or any other personal characteristics). Why not stop giving only like and deslikes when we can evaluate with grades?
